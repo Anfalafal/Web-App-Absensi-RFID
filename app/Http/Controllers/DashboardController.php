@@ -37,12 +37,12 @@ class DashboardController extends Controller
             ")
             ->first();
 
-        $hadirCount = (int) $statsResult->hadir;
+        $hadirCount = (int) $statsResult->hadir + (int) $statsResult->terlambat;
         $izinCount = (int) $statsResult->izin;
         $sakitCount = (int) $statsResult->sakit;
         $alphaCount = (int) $statsResult->alpha;
         $terlambatCount = (int) $statsResult->terlambat;
-        $tidakHadirCount = $izinCount + $sakitCount + $alphaCount + $terlambatCount;
+        $tidakHadirCount = $izinCount + $sakitCount + $alphaCount;
         $belumAbsenCount = $totalStudents - ((int) $statsResult->total);
 
         // Recent attendances with student and class info

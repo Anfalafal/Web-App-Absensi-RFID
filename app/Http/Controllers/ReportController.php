@@ -29,7 +29,7 @@ class ReportController extends Controller
         );
         
         $students = cache()->remember('students.active', 86400, fn() => 
-            Student::where('status', 'active')->orderBy('name')->get()
+            Student::with('class')->where('status', 'active')->orderBy('name')->get()
         );
 
         $reportData = null;

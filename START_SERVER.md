@@ -9,7 +9,7 @@ Untuk ESP32 bisa mengakses API, Laravel harus running dengan `--host=0.0.0.0`
 ### 1. Buka 2 Terminal/CMD di folder `absensi-dg`
 
 **Terminal 1 - Laravel Server:**
-```bash
+```bashmengubah ai 
 php artisan serve --host=0.0.0.0 --port=8000
 ```
 
